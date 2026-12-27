@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="ML-Workbench — Machine learning and data science practice">
+</p>
+
 # AI_PRATICE
 
 <p align="center">
