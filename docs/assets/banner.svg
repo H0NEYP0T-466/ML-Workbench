@@ -1,27 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">ML-Workbench</title><desc id="desc">An open cream notebook releases a sweeping stream of teal and amber light-like data points, symbolizing the collection's hands-on machine learning experiments.</desc>
-<defs>
-<linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#132721"/><stop offset=".55" stop-color="#243b2e"/><stop offset="1" stop-color="#101c17"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#90d5a1" stop-opacity=".3"/><stop offset="1" stop-color="#90d5a1" stop-opacity="0"/></radialGradient>
-<linearGradient id="leftPaper" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#fff7dd"/><stop offset=".75" stop-color="#e0d9b9"/><stop offset="1" stop-color="#b1ac90"/></linearGradient>
-<linearGradient id="rightPaper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff7dd"/><stop offset="1" stop-color="#c6c4a5"/></linearGradient>
-<linearGradient id="ribbon" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#e4ae5d" stop-opacity=".1"/><stop offset=".42" stop-color="#a2d59e"/><stop offset=".9" stop-color="#70a9a1" stop-opacity=".15"/></linearGradient>
-<clipPath id="crop"><rect width="1200" height="340" rx="21"/></clipPath>
-</defs><g clip-path="url(#crop)">
-<rect width="1200" height="340" fill="url(#bg)"/><ellipse cx="925" cy="184" rx="340" ry="248" fill="url(#glow)"/>
-<g transform="translate(923 256)">
-<ellipse rx="231" ry="39" cy="46" fill="#0b1712" opacity=".55"/>
-<path d="M-220-56Q-139-87-4-44Q132-86 220-53L197 48Q84 13 0 51Q-109 14-203 50Z" fill="#586951" stroke="#78977b" stroke-width="2" transform="translate(0 9)"/>
-<path d="M-220-62Q-138-92-3-48L0 47Q-115 6-209 43Z" fill="url(#leftPaper)" stroke="#f9eed2" stroke-width="1.5"/>
-<path d="M-3-48Q131-91 220-61L203 43Q82 8 0 47Z" fill="url(#rightPaper)" stroke="#f9eed2" stroke-width="1.5"/>
-<path d="M-3-48L0 47" stroke="#8e9478" stroke-width="3"/>
-<g fill="none" stroke="#758d72" stroke-width="2" opacity=".45"><path d="M-198-37q92-21 165 7M-195-18q94-21 167 7M-193 0q94-20 170 6M-190 18q96-18 171 7M27-29q93-24 171-9M29-10q91-24 166-8M30 9q83-22 161-7M32 26q83-21 156-6"/></g>
-</g>
-<!-- The stream is decorative sample particles, not a quantitative chart. -->
-<path d="M774 221C783 155 1016 199 1004 123S800 49 1094-28" fill="none" stroke="url(#ribbon)" stroke-width="20" stroke-linecap="round" opacity=".12"/>
-<path d="M775 222C786 152 1013 194 1002 120S805 51 1094-28" fill="none" stroke="url(#ribbon)" stroke-width="3.2" stroke-linecap="round" opacity=".72"/>
-<g fill="#d8efaf" opacity=".93"><circle cx="794" cy="211" r="6"/><circle cx="813" cy="197" r="4"/><circle cx="840" cy="176" r="4"/><circle cx="871" cy="173" r="9"/><circle cx="922" cy="163" r="4"/><circle cx="952" cy="148" r="6"/><circle cx="997" cy="118" r="8"/><circle cx="978" cy="88" r="4"/><circle cx="932" cy="39" r="7"/><circle cx="1007" cy="22" r="3"/><circle cx="1091" cy="30" r="6"/></g>
-<g fill="#efc47b"><circle cx="864" cy="202" r="5"/><circle cx="904" cy="139" r="6"/><circle cx="950" cy="114" r="3"/><circle cx="1017" cy="75" r="7"/><circle cx="997" cy="47" r="5"/><circle cx="1056" cy="7" r="5"/></g>
-<g fill="#8ad3ca"><circle cx="834" cy="141" r="4"/><circle cx="895" cy="92" r="5"/><circle cx="943" cy="70" r="6"/><circle cx="1018" cy="177" r="5"/><circle cx="1079" cy="109" r="4"/><circle cx="1088" cy="72" r="8"/></g>
-<g font-family="Georgia,'Times New Roman',serif"><text x="57" y="152" font-size="83" font-weight="700" letter-spacing="-3.6" fill="#f3f0d9">ML-Workbench</text><text x="62" y="205" font-size="30" fill="#d8e3c6">Explore machine learning by doing.</text></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>ML-Workbench</title><desc>Illustrative linear regression of marks against hours studied.</desc>
+<path fill="#fff9ec" d="M0 0h1200v300H0z"/>
+<g font-family="Arial,sans-serif" fill="#243654">
+<text x="44" y="146" font-weight="bold" font-size="79" letter-spacing="-3">ML-Workbench</text>
+<text x="48" y="203" font-size="31">Student grade prediction</text>
+<path stroke="#243654" stroke-width="4" fill="none" d="M727 34v204h420"/>
+<path stroke="#cf472b" stroke-width="6" d="M743 222L1122 46"/>
+<path stroke="#236291" stroke-width="18" stroke-linecap="round" d="M765 183h1m45 11h1m22-49h1m50 32h1m10-55h1m52-24h1m40 26h1m31-67h1m38 31h1m45-51h1"/>
+<text x="862" y="277" font-size="26">Study hours</text>
+<text transform="translate(703 176) rotate(-90)" font-size="26">Marks</text></g></svg>
